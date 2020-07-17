@@ -9,7 +9,7 @@ Click "Add image". This will prompt you to add an image and then the correspondi
 Finally, you will be asked to enter a scale factor. This will resize your image for memory reasons.<br/>
 _Note_: (Still working on better memory management for this program so that this step is no longer necessary)
 
-Then
+Then close the window to begin loading the data.
 
 ## Drawing an ROI
 ## Filtering data
